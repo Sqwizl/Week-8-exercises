@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercises</title>
+</head>
+
+<body>
+    <h3>Output the value "First one's always the hardest" to the developer console.</h3>
+
+    <script>
+        console.log("First one's always the hardest");
+    </script>
+    <br>
+    <img src="/Users/student/Documents/workspace/week-8/ss1.png" alt="ss of console" height="200" width="600">
+    <br>
+    <h3>Type out the following symbols:</h3>
+
+    <p>a pair of parentheses - () <br>
+        a pair of square brackets - []<br>
+        a colon - : <br>
+        a semi-colon - ; <br>
+        a pair of braces - {}
+    </p>
+
+    <h3>Which digits are used?</h3>
+
+    <p>
+        in hexadecimal notation - Uses 16 digits (base-16), 0-9 A-F represents values 10-15. Each digt represents a
+        power of 16.
+        in binary notation - Uses only two digits. 0 and 1. Where each digt represents a power of 2.
+    </p>
+    <br>
+    <br>
+    <script src="review.js"></script> <!--Exercise 4-->
+    <img src="/Users/student/Documents/workspace/week-8/ss2.png" alt="ss of console" height="200">
+
+    <h3> Use node to evaluate following expressions: </h3>
+    <p>
+        2 ** (2 + "1") / 4 / 4 / 4 / (4 / 4) / 10 ** 6; <br> <br>
+        What is the result? - 0.032768
+        <br>
+    </p>
+    <img src="/Users/student/Documents/workspace/week-8/ss3.png" alt=" ss of console" height="200" width="600">
+    <br>
+    <h3>Declare an immutable variable</h3>
+    const gymbro = true;
+    <br>
+    <h3>Build Comparison between LEGDAY and number 90</h3>
+    <script>
+        let legDay = 90;
+        console.log(legDay === 90);
+
+        if (legDay === 90) {
+            console.log("legDay is exactly equal to 90");
+        }
+
+        legDay = 89
+        console.log(legDay === 90);
+    </script>
+    <img src="/Users/student/Documents/workspace/week-8/ss4.png" alt="ss of console" height="200">
+    <br>
+    <h3>Translate this string concatenation into a string interpolation:</h3>
+    <p>
+        let personOrBarnacle = "Patrick";<br>
+        let greeting = "Hello ";<br>
+        let result = greeting + "this is " + personOrBarnacle + "!?";
+    </p>
+    <script>
+        let personOrBarnacle = "Patrick";
+        let greeting = "Hello ";
+        let result = greeting + "this is " + personOrBarnacle + "!?";
+
+        let PersonOrBarnacle = "Patrck";
+        let greeting11 = "Hello ";
+        let result1 = `${greeting11}this is ${PersonOrBarnacle}!?`;
+
+        console.log(result);
+        console.log(result1)
+
+    </script>
+    <br>
+    <img src="/Users/student/Documents/workspace/week-8/ss5.png" alt="ss of console" height="200">
+    <br>
+    <h3>Write an IF statement</h3>
+    <p>
+        when health is equal or greater to 10 but smaller than 50, it should print "not terrible"<br>
+        when health is equal or less than 0, it should print "terrible"
+        when health is equal or greater to 50, it should print "optimal"
+    </p>
+    <br>
+    <script>
+        let health = 50;
+        if (health <= 0) {
+            console.log("terrible");
+        }
+        else if (health >= 10 && health < 50) {
+            console.log("not terrible");
+        }
+        else if (health >= 50) {
+            console.log("optimal");
+        }
+    </script>
+    <img src="/Users/student/Documents/workspace/week-8/ss6.png" alt=" ss of console" height="200">
+    <br>
+    <h3>
+        Write a while-loop that adds 1 to a variable until the variable reaches 10.
+        Print the variable every loop.</h3>
+    <script>
+        let variable = 0;
+        while (variable < 10) {
+            variable += 1;
+            console.log(variable);
+        }
+    </script>
+    <img src="/Users/student/Documents/workspace/week-8/ss7.png" alt="ss of console" height="200">
+</body>
+
+</html>
